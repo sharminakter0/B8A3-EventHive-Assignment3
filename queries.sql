@@ -40,3 +40,22 @@ WHERE
   )
 ORDER BY
   e.id ASC;
+
+-- Query 3
+-- Tech events with available seats on or after the specified date.
+-- Ordered by event date, then event ID.
+SELECT
+  id AS event_id,
+  title,
+  available_seats,
+  price
+FROM
+  events
+WHERE
+  category = 'tech'
+  AND available_seats >= 1
+  AND date >= '2027-02-01 09:00:00+06'
+ORDER BY
+  date ASC,
+  id ASC;
+  
