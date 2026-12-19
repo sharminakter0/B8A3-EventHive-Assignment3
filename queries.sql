@@ -19,3 +19,24 @@ FROM
 ORDER BY
   b.id ASC;
 
+-- Query 2
+-- Events that have never received any bookings.
+-- NOT EXISTS excludes events with any booking history,
+-- including cancelled bookings.
+SELECT
+  e.id AS event_id,
+  e.title,
+  e.category
+FROM
+  events e
+WHERE
+  NOT EXISTS (
+    SELECT
+      1
+    FROM
+      bookings b
+    WHERE
+      b.event_id = e.id
+  )
+ORDER BY
+  e.id ASC;
