@@ -192,7 +192,7 @@ The result is sorted by revenue in descending order, followed by event ID in asc
 
 ## Viva Video
 
-[EventHive Viva Video](VIVA_VIDEO_LINK)
+[EventHive Viva Video](https://drive.google.com/file/d/1KM_VaxvHM1RTqnSAGHRerTNFJMviWpcW/view?usp=sharing)
 
 ---
 
